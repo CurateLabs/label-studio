@@ -1,0 +1,208 @@
+{
+  "release": "1.23.2",
+  "sha": "df96d79183156e556d91825d15fa7721f1145e1a",
+  "release_url": "https://github.com/HumanSignal/label-studio/releases/tag/1.23.2",
+  "conflicts": [],
+  "upstream_workflow_changes": [],
+  "security_review": [
+    {
+      "repository": "HumanSignal/label-studio",
+      "ghsa_id": "GHSA-pqf8-542r-76hg",
+      "severity": "medium",
+      "updated_at": "2026-10-28T13:48:18Z",
+      "url": "https://github.com/HumanSignal/label-studio/security/advisories/GHSA-pqf8-542r-76hg",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "label-studio"
+          },
+          "vulnerable_version_range": "<=1.23.0",
+          "patched_versions": "1.23.1",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-xjwv-fw68-2chh",
+      "severity": "medium",
+      "updated_at": "2026-11-17T22:31:00Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-xjwv-fw68-2chh",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "authlib"
+          },
+          "vulnerable_version_range": ">= 1.0.0, <= 1.9.8",
+          "patched_versions": "1.9.9",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-5mqf-4prf-9r2m",
+      "severity": "medium",
+      "updated_at": "2026-11-16T10:51:23Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-5mqf-4prf-9r2m",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "authlib"
+          },
+          "vulnerable_version_range": ">= 1.0.0, < 1.9.8",
+          "patched_versions": "1.9.8",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-4gjv-v7fq-ghfp",
+      "severity": "medium",
+      "updated_at": "2026-11-16T10:50:07Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-4gjv-v7fq-ghfp",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "authlib"
+          },
+          "vulnerable_version_range": "< 1.9.8",
+          "patched_versions": "1.9.8",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-8cj9-p42v-64gg",
+      "severity": "high",
+      "updated_at": "2026-11-16T10:48:49Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-8cj9-p42v-64gg",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "authlib"
+          },
+          "vulnerable_version_range": ">= 1.0.0, < 1.9.7",
+          "patched_versions": "1.9.7",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-cg3f-7pqx-v33v",
+      "severity": "medium",
+      "updated_at": "2026-11-14T20:00:37Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-cg3f-7pqx-v33v",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "authlib"
+          },
+          "vulnerable_version_range": ">= 1.9.0, < 1.9.6",
+          "patched_versions": "1.9.6",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-9qr6-8289-9j56",
+      "severity": "medium",
+      "updated_at": "2026-11-04T09:04:12Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-9qr6-8289-9j56",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "authlib"
+          },
+          "vulnerable_version_range": ">= 1.9.0, <= 1.9.3",
+          "patched_versions": "1.9.4",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-f3fg-34g9-v7jx",
+      "severity": "high",
+      "updated_at": "2026-11-01T20:45:07Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-f3fg-34g9-v7jx",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "Authlib"
+          },
+          "vulnerable_version_range": ">= 1.9.0, <= 1.9.1",
+          "patched_versions": "1.9.2",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-gp2m-377p-m4j3",
+      "severity": "high",
+      "updated_at": "2026-11-03T09:12:20Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-gp2m-377p-m4j3",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "Authlib"
+          },
+          "vulnerable_version_range": "<= 1.9.2",
+          "patched_versions": "1.9.3",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-f7j6-p4qx-gq99",
+      "severity": "high",
+      "updated_at": "2026-11-05T16:18:09Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-f7j6-p4qx-gq99",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "authlib"
+          },
+          "vulnerable_version_range": ">= 1.3.1, <= 1.9.4",
+          "patched_versions": "1.9.5",
+          "vulnerable_functions": []
+        }
+      ]
+    },
+    {
+      "repository": "authlib/authlib",
+      "ghsa_id": "GHSA-c73q-w75p-j82v",
+      "severity": "high",
+      "updated_at": "2026-10-28T02:55:57Z",
+      "url": "https://github.com/authlib/authlib/security/advisories/GHSA-c73q-w75p-j82v",
+      "vulnerabilities": [
+        {
+          "package": {
+            "ecosystem": "pip",
+            "name": "Authlib"
+          },
+          "vulnerable_version_range": ">=0.15,<=1.9.0",
+          "patched_versions": "1.9.1",
+          "vulnerable_functions": []
+        }
+      ]
+    }
+  ],
+  "status": "UNQUALIFIED; retain deployed image; review routes, dependencies, license and immutable image digest"
+}
