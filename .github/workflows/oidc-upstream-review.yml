@@ -1,6 +1,5 @@
 name: Review upstream Community releases
 on:
-  schedule: [{cron: '37 8 * * 1'}]
   workflow_dispatch:
 permissions:
   contents: write

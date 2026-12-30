@@ -108,6 +108,20 @@ on a separate origin, with its own cookies and tokens. No Verdant code lives her
 
 ## Local qualification
 
+CurateLabs runs quality checks locally before pushing. Install the existing
+pre-push integration once per clone with `make configure-hooks` (requires
+`pre-commit`). It retains the upstream lint/format checks and runs the fork's
+Python unit suite for OIDC changes. Changes to the bridge, application,
+frontend or OIDC runtime files also run `qualify.sh` in the pre-push hook;
+OIDC documentation and evidence alone do not start Docker qualification.
+That hook requires the Docker/browser prerequisites below and fails the push
+when qualification fails. The fast unit suite does not replace native
+DB/protocol/browser acceptance. Run it directly with:
+
+```sh
+python3 -m unittest discover -s deploy/oidc -p 'test_*.py'
+```
+
 For a digest-pinned image delivered through a loopback-only OSS registry, use
 [the local pilot handoff](LOCAL-PILOT.md). Its command runs qualification before
 publication and checks the pulled manifest with the stock browser and recovery
@@ -283,11 +297,23 @@ review. A newly added upstream publication/deployment workflow therefore cannot
 activate just because update automation opened a PR. Integration conflicts still
 stop the merge and produce review work.
 
+Both fork-owned cloud workflows are manual-only: pull requests, branch pushes
+and schedules do not start them. They retain their existing GitHub-hosted
+Ubuntu runner/toolchain as an explicit manual exception; this change does not
+claim a verified Groundbox image migration for this Docker/browser profile.
+An operator may request a cloud run explicitly with:
+
+```sh
+gh workflow run oidc-qualification.yml --ref <candidate-branch>
+gh workflow run oidc-upstream-review.yml --ref develop
+```
+
 `oidc-upstream-review.yml` checks upstream release and Label Studio/Authlib
-security notifications weekly and on demand,
+security notifications on an explicit operator request,
 stages a merge on an update branch, and opens one draft PR. Conflicts are
 recorded in a reviewable candidate file when the merge cannot be staged.
-It dispatches candidate qualification because GITHUB_TOKEN-created PR events
+That manual request can dispatch candidate qualification, consuming another
+cloud job, because GITHUB_TOKEN-created PR events
 do not trigger workflows automatically. It has no deployment step. New or
 updated advisories are compared with reviewed evidence snapshots and open a
 security-review draft even without a new upstream release. Actions must permit

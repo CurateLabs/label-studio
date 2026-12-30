@@ -12,6 +12,19 @@ repos:
         args: [ --check, --diff, --color ]
   - repo: local
     hooks:
+      - id: oidc-unit-tests
+        name: fork OIDC unit tests
+        entry: python3 -m unittest discover -s deploy/oidc -p test_*.py
+        language: system
+        pass_filenames: false
+        files: ^deploy/oidc/
+      - id: oidc-local-qualification
+        name: fork OIDC Docker and browser qualification
+        entry: bash deploy/oidc/qualify.sh
+        language: system
+        pass_filenames: false
+        files: ^(verdant_ls/|label_studio/|web/|deploy/oidc/)
+        exclude: ^deploy/oidc/(evidence/|.*\.md$)
       - id: biome-check
         name: biome-check
         entry: bash -c 'cd web && yarn biome check . --diagnostic-level=error'
