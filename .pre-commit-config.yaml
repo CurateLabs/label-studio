@@ -23,7 +23,7 @@ repos:
         entry: bash deploy/oidc/qualify.sh
         language: system
         pass_filenames: false
-        files: ^(verdant_ls/|label_studio/|web/|deploy/oidc/)
+        files: ^(verdant_ls/|label_studio/|web/|deploy/oidc/|pyproject\.toml$|\.dockerignore$|LICENSE$|NOTICE$)
         exclude: ^deploy/oidc/(evidence/|.*\.md$)
       - id: biome-check
         name: biome-check

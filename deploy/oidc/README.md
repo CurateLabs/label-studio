@@ -112,7 +112,8 @@ CurateLabs runs quality checks locally before pushing. Install the existing
 pre-push integration once per clone with `make configure-hooks` (requires
 `pre-commit`). It retains the upstream lint/format checks and runs the fork's
 Python unit suite for OIDC changes. Changes to the bridge, application,
-frontend or OIDC runtime files also run `qualify.sh` in the pre-push hook;
+frontend or OIDC runtime files, or the image's root `pyproject.toml`,
+`.dockerignore`, `LICENSE` or `NOTICE` inputs, also run `qualify.sh` in the pre-push hook;
 OIDC documentation and evidence alone do not start Docker qualification.
 That hook requires the Docker/browser prerequisites below and fails the push
 when qualification fails. The fast unit suite does not replace native
